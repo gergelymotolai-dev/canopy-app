@@ -17,12 +17,14 @@ Canopy needs Windows 10 or 11 (64-bit).
 
 ## On a Mac, a Chromebook or any other computer
 
-**Canopy-offline.html** is Canopy as one single file that opens in a browser. Nothing is installed, and it works without internet.
+**[Open Canopy in your browser](https://gergelymotolai-dev.github.io/canopy-app/canopy-offline.html)**. There is nothing to download, and what you make stays in your own browser.
+
+To use it without internet, take it with you as a file. **Canopy-offline.html** is Canopy as one single file that opens in a browser. Nothing is installed.
 
 1. Open the [newest version](https://github.com/gergelymotolai-dev/canopy-app/releases/latest) and download **Canopy-offline.html** under **Assets**.
 2. Double-click the downloaded file. It opens in your browser. Chrome and Edge work best.
 
-Your presentations are kept in that browser, so save a copy of the important ones with **File › Save a Copy**. For live lessons with student phones, this version also needs Python on your computer. On Windows, the app above has everything built in.
+Either way, your presentations are kept in the browser you use, so save a copy of the important ones with **File › Save a Copy**. For live lessons with student phones, this version also needs Python on your computer. On Windows, the app above has everything built in.
 
 ## What is in this repository
 
