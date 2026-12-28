@@ -17,9 +17,9 @@ Canopy needs Windows 10 or 11 (64-bit).
 
 ## On a Mac, a Chromebook or any other computer
 
-[canopy-offline.html](https://github.com/gergelymotolai-dev/canopy-app/blob/main/canopy-offline.html) is Canopy as one single file that opens in a browser. Nothing is installed, and it works without internet.
+**Canopy-offline.html** is Canopy as one single file that opens in a browser. Nothing is installed, and it works without internet.
 
-1. Open [the file](https://github.com/gergelymotolai-dev/canopy-app/blob/main/canopy-offline.html) and click the download button at the top right of it (“Download raw file”).
+1. Open the [newest version](https://github.com/gergelymotolai-dev/canopy-app/releases/latest) and download **Canopy-offline.html** under **Assets**.
 2. Double-click the downloaded file. It opens in your browser. Chrome and Edge work best.
 
 Your presentations are kept in that browser, so save a copy of the important ones with **File › Save a Copy**. For live lessons with student phones, this version also needs Python on your computer. On Windows, the app above has everything built in.
@@ -28,7 +28,7 @@ Your presentations are kept in that browser, so save a copy of the important one
 
 - `version.json` says which version is the newest. Canopy reads it about once a day, so it can tell you when there is a new one. It sends nothing about you, your presentations or your students. You can turn this off in Canopy under **File › Home**.
 - The downloads are under [Releases](https://github.com/gergelymotolai-dev/canopy-app/releases).
-- `canopy-offline.html` is Canopy 1.2.0 for the browser.
+- `canopy-offline.html` is Canopy 1.2.0 for the browser, the same file as in the release.
 - `LICENSE-fonts.txt` names the makers of the fonts in Canopy and their licenses.
 
 No presentations, class lists or student data are ever kept here.
