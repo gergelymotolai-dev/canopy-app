@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "notes": [
-    "Review games: a quick contest for the whole class, with nicknames or real names",
-    "Each class folder is in the File menu, one click away",
-    "Canopy tells you here when a newer version is ready"
+    "Practice at home: a file students go through on their own, with explanations",
+    "Pick a student or make groups, and mark late or excused",
+    "A question bank by topic, equations, picture descriptions and live captions"
   ]
 }
