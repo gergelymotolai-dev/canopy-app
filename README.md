@@ -15,6 +15,15 @@ Nothing to download. What you make stays in your own browser.
 
 Both are on the same page, under **Assets**.
 
+## New in 1.3.0
+
+- **Practice at home:** a file with your quiz questions that students go through on their own, with explanations.
+- **Pick a student or make groups:** press **S** or **U** while presenting. Only students who have checked in take part.
+- **Late and excused** in the attendance, next to present and absent.
+- **Question Bank:** all your quiz questions by topic. Tick some and make a review game or a practice file.
+- **Equations** for math and chemistry.
+- **Picture descriptions**, and **live captions** in the Windows app: press **H** while presenting. The captions understand English and work without the internet.
+
 ## The Windows app
 
 1. Open the [newest version](https://github.com/gergelymotolai-dev/canopy-app/releases/latest).
@@ -30,7 +39,7 @@ The Windows app needs Windows 10 or 11 (64-bit).
 
 The link at the top of this page opens Canopy right away. To use it without internet, download it as one single file:
 
-1. Open the [newest version](https://github.com/gergelymotolai-dev/canopy-app/releases/latest) and download **Canopy-offline.html** under **Assets**.
+1. Open the [newest version](https://github.com/gergelymotolai-dev/canopy-app/releases/latest) and download **Canopy-…-offline.html** under **Assets**.
 2. Double-click the downloaded file. It opens in your browser. Chrome and Edge work best.
 
 Either way, your presentations are kept in the browser you use, so save a copy of the important ones with **File › Save a Copy**. For live lessons with student phones, this version also needs Python on your computer. The Windows app has everything built in.
@@ -39,7 +48,7 @@ Either way, your presentations are kept in the browser you use, so save a copy o
 
 - `version.json` says which version is the newest. Canopy reads it about once a day, so it can tell you when there is a new one. It sends nothing about you, your presentations or your students. You can turn this off in Canopy under **File › Home**.
 - The downloads are under [Releases](https://github.com/gergelymotolai-dev/canopy-app/releases).
-- `canopy-offline.html` is Canopy 1.2.0 for the browser, the same file as in the release.
+- `canopy-offline.html` is Canopy 1.3.0 for the browser.
 - `LICENSE-fonts.txt` names the makers of the fonts in Canopy and their licenses.
 
 No presentations, class lists or student data are ever kept here.
